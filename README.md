@@ -1,5 +1,11 @@
 # plaud-project-migration
 
+## Update 2026-12-01
+
+It looks like Plaud have configured it so that the update now keeps your previous folder organisation. Therefore this script is no longer required.
+
+# Archive
+
 Extract your [Plaud](https://plaud.ai) recording-to-project groupings before they get lost.
 
 Plaud is replacing its current organisation model with a "Knowledge Base" organised by **Time** and
